@@ -1,0 +1,7 @@
+# ESCENARIO 5 (Tarea 2): codigo original entregado, sin indentacion
+while chequeo_baterias:
+if voltios > 30:
+print("PELIGRO: Sobretension extrema. Fusible abierto.")
+chequeo_baterias = False
+elif voltios < 21:
+print("Proteccion: Desconexion de carga por descarga")

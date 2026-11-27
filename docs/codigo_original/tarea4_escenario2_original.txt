@@ -1,0 +1,12 @@
+# ESCENARIO 2 (Tarea 4): codigo computacionalmente ineficiente
+temperaturas_caldera=[110.5,112.3,115.8,111.2,118.4]*2000
+def filtrar_ruido_termico():
+	temperaturas_filtradas=[]
+	# Ineficiencia: bucle anidado que recalcula la suma completa desde cero en cada posicion
+	for i in range(len(temperaturas_caldera)):
+		suma_temporal=0
+		for j in range(0,i+1):
+			suma_temporal=suma_temporal+temperaturas_caldera[j]
+		promedio=suma_temporal/(i+1)
+		temperaturas_filtradas.append(promedio)
+	return temperaturas_filtradas
